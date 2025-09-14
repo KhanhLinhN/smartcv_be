@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\twili\\source\\repos\\smartcv_be\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{845F42A1-1AC7-492C-B5A3-9575C09E3A52}|smartcv_be\\smartcv_be.csproj|c:\\users\\twili\\source\\repos\\smartcv_be\\smartcv_be\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{845F42A1-1AC7-492C-B5A3-9575C09E3A52}|smartcv_be\\smartcv_be.csproj|solutionrelative:smartcv_be\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\twili\\source\\repos\\smartcv_be\\smartcv_be\\Dockerfile",
+              "RelativeDocumentMoniker": "smartcv_be\\Dockerfile",
+              "ToolTip": "C:\\Users\\twili\\source\\repos\\smartcv_be\\smartcv_be\\Dockerfile",
+              "RelativeToolTip": "smartcv_be\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-10T15:45:48.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
